@@ -1,3 +1,14 @@
+# ! IMPORTANT !
+**RUHMI v3.0 is now available. Please use v3.0 or later for all new and ongoing development**  
+
+**RUHMI v3.0 is the latest generation of Renesas' foundational AI software, with an updated compiler and runtime and a consistent AI development experience across Renesas MCUs and MPUs.**  
+**[RUHMI v3.0](https://github.com/renesas/ruhmi-mpu-tfl-u55)**  
+**New users: start your project with v3.0 or later.**  
+**Existing v2.x users: start migrating to v3.0 or later.**  
+
+**For any assistance, contact your local Renesas representative or contact [Renesas Technical Support](https://www.renesas.com/support).**  
+
+
 # RUHMI Framework AI Model Compiler for RZ/G3E
 
 [![License](https://img.shields.io/badge/License-LICENSE.md-blue.svg)](LICENSE.md)
